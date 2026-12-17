@@ -6,4 +6,4 @@ Full stack developer moving deeper into offensive security.
 
 - **Currently studying:** TryHackMe SEC1 and Hack The Box CJCA (Certified Junior Cybersecurity Associate)
 - **Certificates:** TryHackMe Pre Security and Cyber Security 101 learning paths
-- **Projects:** write-ups and tools for the PortSwigger Web Security Academy
+- **Projects:** I write up labs and document my findings, and build tools along the way
